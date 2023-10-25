@@ -7,12 +7,11 @@
 
  ### Sistema de Registro 
 * login
-* sign in 
+* registro 
 
 ### Sistema de marcação para consertar o seu veículo 
 * receber mensagem dizendo que a marcação está confirmada
-* opção de marcação sem login no site (é preciso colocar todas as informações aka clientes e veiculo )
-* opção de marcação com login no site (não é preciso colocar todas as informações do cliente, só do veiculo)
+* opção de marcação, não é preciso colocar todas as informações do cliente, pois já está registrado no sistema da oficina 
 
 ### Menus 
 * Menu principal 
